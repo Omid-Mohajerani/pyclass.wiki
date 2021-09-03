@@ -1,4 +1,4 @@
-### Defining a Function:
+### Defining a Function
 
 ```python
 def greet_user():
