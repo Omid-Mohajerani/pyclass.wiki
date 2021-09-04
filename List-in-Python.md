@@ -123,6 +123,14 @@ print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List011.png)
 
+You can also sort this list in reverse alphabetical order by passing the argument reverse=True to the sort() method.
+
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+friends.sort(reverse=True)
+print(friends)
+```
+
 ***
 
 
