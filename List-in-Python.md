@@ -6,7 +6,7 @@ friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 
 print(friends)
 ```
-
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List001.png)
 ***
 
 ### Accessing Elements in a List
@@ -15,3 +15,4 @@ friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 
 print(friends[0])
 ```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List002.png)
