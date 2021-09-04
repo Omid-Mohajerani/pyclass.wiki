@@ -77,5 +77,23 @@ def get_formatted_name(first_name,last_name):
 myname = get_formatted_name('omid','mohajerani')
 print(myname)
 ```
+Making an Argument Optional (using default value)
+```python
+def get_formatted_name(first_name, last_name, middle_name=''):
+     """Return a full name, neatly formatted."""
+     if middle_name:
+         full_name = f"{first_name} {middle_name} {last_name}"
+     else:
+         full_name = f"{first_name} {last_name}"
+     return full_name.title()
+
+
+myname = get_formatted_name('omid', 'mohajerani')
+print(myname)
+myfullname = get_formatted_name('omid', 'mohajerani', 'reza')
+print(myfullname)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/Functions_003.png)
+
 
 
