@@ -53,3 +53,13 @@ print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List005.png)
 
+***
+
+### Inserting Elements into a List
+
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+friends[0] = 'Amir'
+print(friends)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List006.png)
