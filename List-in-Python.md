@@ -148,6 +148,14 @@ print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List013.png)
 ***
+### Finding the Length of a List
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+print(len(friends))
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List014.png)
+
+***
 
 
 
