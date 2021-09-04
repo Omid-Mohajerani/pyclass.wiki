@@ -50,6 +50,21 @@ describe_pet(pet_name="pishi",animal_type="cat")
 ```
 ![Keyword Arguments in Python functions](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/Function_002.png)
 
+***
+
+### Default Values 
+
+```python
+def describe_pet(pet_name,animal_type = 'cat'):
+    """ Display information about a pet """
+    print(f"\nI have a {animal_type}.")
+    print(f"My {animal_type}'s name is {pet_name.title()}'")
+
+describe_pet('pishi')
+```
+![](https://github.com/Omid-Mohajerani/pyclass/blob/main/imgs/Functions_001.png)
+
+***
 
 
 
