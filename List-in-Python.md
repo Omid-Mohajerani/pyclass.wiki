@@ -88,3 +88,19 @@ print(f"myfriend list : {friends}")
 
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List008.png)
+
+***
+
+### Popping Items from any Position in a List
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+
+myfriend = friends.pop(2)
+
+print(f"myfriend variable : {myfriend}")
+print(f"myfriend list : {friends}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List009.png)
+
+***
+
