@@ -27,6 +27,9 @@ print(f"friend[-2] : {friends[-2]}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List003.png)
 
+***
+
+
 
 
 
