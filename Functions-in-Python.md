@@ -109,10 +109,10 @@ In Python programming, the pass statement is a null statement. The difference be
 
 However, nothing happens when the pass is executed. It results in no operation (NOP).
 ```python
-def testfunction1():
+def testfunction():
     pass
 
-testfunction1()
+testfunction()
 ```
 
 
