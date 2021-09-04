@@ -132,6 +132,23 @@ print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List012.png)
 ***
+### Sorting a List Temporarily with the sorted() Function
+
+To maintain the original order of a list but present it in sorted order, you can use the sorted() function.
+
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+friends.sort(reverse=True)
+print("Here is the original list:")
+print(friends)
+print("\nHere is the sorted list:")
+print(sorted(friends))
+print("\nHere is the original list again:")
+print(friends)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List013.png)
+***
+
 
 
 
