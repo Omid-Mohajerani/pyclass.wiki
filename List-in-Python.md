@@ -39,4 +39,17 @@ print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List004.png)
 
+The append() method makes it easy to build lists dynamically. For example, you can start with an empty list and then add items to the list using a series of append() calls.
+
+```python
+friends = []
+
+friends.append('omid')
+friends.append('mahboob')
+friends.append('amin')
+friends.append('ehsan')
+
+print(friends)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List005.png)
 
