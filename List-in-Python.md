@@ -130,7 +130,7 @@ friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 friends.sort(reverse=True)
 print(friends)
 ```
-
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List012.png)
 ***
 
 
