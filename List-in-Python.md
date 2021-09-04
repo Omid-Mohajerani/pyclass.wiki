@@ -103,4 +103,18 @@ print(f"myfriend list : {friends}")
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List009.png)
 
 ***
+### Removing an Item by Value
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+
+friends.remove('omid')
+print(friends)
+```
+
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List010.png)
+
+***
+
+
+
 
