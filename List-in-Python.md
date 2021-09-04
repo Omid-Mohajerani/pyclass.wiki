@@ -10,9 +10,23 @@ print(friends)
 ***
 
 ### Accessing Elements in a List
+Python considers the first item in a list to be at position 0, not position 1.
 ```python
 friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 
 print(friends[0])
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List002.png)
+
+By asking for the item at index -1, Python always returns the last item in the list
+
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+```python
+print(f"friend[-1] : {friends[-1]}")
+print(f"friend[-2] : {friends[-2]}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List003.png)
+
+
+
+
