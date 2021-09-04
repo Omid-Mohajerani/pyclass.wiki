@@ -104,6 +104,9 @@ def add_numbers(num1: int, num2: int) -> int:
     return num1 + num2
 print(add_numbers(3, 5))
 ```
+
+***
+
 ### Pass
 In Python programming, the pass statement is a null statement. The difference between a comment and a pass statement in Python is that while the interpreter ignores a comment entirely, the pass is not ignored.
 
