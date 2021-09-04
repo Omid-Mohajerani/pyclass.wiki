@@ -95,5 +95,14 @@ print(myfullname)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/Functions_003.png)
 
+***
+### Type hints
+
+While type hints can help structure your projects better, they are just that — hints — and by default do not affect the runtime.
+```python
+def add_numbers(num1: int, num2: int) -> int:
+    return num1 + num2
+print(add_numbers(3, 5))
+```
 
 
