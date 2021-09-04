@@ -26,4 +26,20 @@ Using the range() Function
 for value in range(1, 5):
     print(value)
 ```
+### Using range() to Make a List of Numbers
+```python
+numbers = list(range(1, 6))
+print(numbers)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List017.png)
+
+If you pass the third argument to range(), Python uses that value as a step size when generating numbers.
+
+```python
+even_numbers = list(range(2, 11, 2))
+print(even_numbers)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List018.png)
+
+
 
