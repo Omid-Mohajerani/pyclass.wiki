@@ -35,5 +35,21 @@ describe_pet('Cat', 'Pishi')
 ```
 ![](https://github.com/Omid-Mohajerani/pyclass/blob/main/imgs/Functions_001.png)
 
+Keyword Arguments:
+```python
+def describe_pet(animal_type,pet_name):
+    """ Display information about a pet """
+    print(f"\nI have a {animal_type}.")
+    print(f"My {animal_type}'s name is {pet_name.title()}'")
+
+
+""" Here we can the functions  with arguments """
+describe_pet(animal_type="cat",pet_name="pishi")
+print("\n Result if we change the sequence of the keyword arguments")
+describe_pet(pet_name="pishi",animal_type="cat")
+```
+![Keyword Arguments in Python functions](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/Function_002.png)
+
+
 
 
