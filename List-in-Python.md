@@ -115,6 +115,15 @@ print(friends)
 
 ***
 
+### Sorting a List Permanently with the sort() Method
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+friends.sort()
+print(friends)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List011.png)
+
+***
 
 
 
