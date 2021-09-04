@@ -41,5 +41,18 @@ print(even_numbers)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List018.png)
 
+***
+### Min, Max, Sum
+```python
+digits = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+print(f"Min : {min(digits)}")
+print(f"Max : {max(digits)}")
+print(f"Sum : {sum(digits)}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List019.png) 
+
+***
+
+
 
 
