@@ -16,6 +16,7 @@ for friend in friends:
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List016.png)
 
+
 ***
 
 ### Making Numerical Lists
@@ -60,5 +61,5 @@ print(friends[0:3])
 print(friends[3:])
 print(friends[:3])
 ```
-
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List020.png)
 
