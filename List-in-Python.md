@@ -31,7 +31,12 @@ print(f"friend[-2] : {friends[-2]}")
 ### Adding Elements to a List
 
 Appending Elements to the End of a List
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 
+friends.append('amir')
+print(friends)
+```
 
 
 
