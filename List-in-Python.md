@@ -19,16 +19,18 @@ print(friends[0])
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List002.png)
 
 By asking for the item at index -1, Python always returns the last item in the list
-
-friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 ```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+
 print(f"friend[-1] : {friends[-1]}")
 print(f"friend[-2] : {friends[-2]}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List003.png)
 
 ***
+### Adding Elements to a List
 
+Appending Elements to the End of a List
 
 
 
