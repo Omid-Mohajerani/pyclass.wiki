@@ -63,3 +63,12 @@ print(friends[:3])
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List020.png)
 
+***
+### Looping Through a Slice
+
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+for friend in friends[0:2]:
+    print(f"{friend.title()}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List021.png)
