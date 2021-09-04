@@ -52,7 +52,7 @@ print(f"Sum : {sum(digits)}")
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List019.png) 
 
 ***
-
+### Slicing a List
 
 
 
