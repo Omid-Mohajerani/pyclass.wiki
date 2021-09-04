@@ -63,3 +63,16 @@ friends[0] = 'Amir'
 print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List006.png)
+
+***
+
+### Removing Elements from a List
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+del friends[0]
+print(friends)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List007.png)
+
+***
+
