@@ -76,3 +76,15 @@ print(friends)
 
 ***
 
+### Removing an Item Using the pop() Method
+If we want to use the value of an item after you remove it from a list we will use pop()
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+
+myfriend = friends.pop()
+
+print(f"myfriend variable : {myfriend}")
+print(f"myfriend list : {friends}")
+
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List008.png)
