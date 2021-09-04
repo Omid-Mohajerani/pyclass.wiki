@@ -53,6 +53,12 @@ print(f"Sum : {sum(digits)}")
 
 ***
 ### Slicing a List
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
 
+print(friends[0:3])
+print(friends[3:])
+print(friends[:3])
+```
 
 
