@@ -121,6 +121,13 @@ A tuple looks just like a list except you use parentheses instead of square brac
 friends = ('omid', 'mahboob', 'amin', 'ehsan', 'alborz')
 print(f"friends Tuple : {friends}")
 ```
+Let’s see what happens if we try to change one of the items in the tuple dimensions:
+
+```python
+friends = ('omid', 'mahboob', 'amin', 'ehsan', 'alborz')
+friends[0] = 'Amir'
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List025.png)
 
 
 
