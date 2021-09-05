@@ -46,7 +46,7 @@ sphearvariable = sphere(userinput,r)
 print(f"{userinput.title()} of sphere with r = {r} :  {sphearvariable}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s4h3.png)
-### s4h4 : Calculate area and volumme of a cone
+### s4h4 : Calculate area and volume of a cone
 ```python
 import math
 
