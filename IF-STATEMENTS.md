@@ -17,6 +17,7 @@ Ignoring Case When Checking for Equality
 ```python
 if car.lower() == 'audi':
 ```
+
 Checking for Inequality
 ```python
 if car != 'bmw':
@@ -53,6 +54,17 @@ else:
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF003.png)
 
+***
 
-
+### The if-elif-else Chain
+```python
+age = 12
+if age < 4:
+    print("Your admission cost is $0.")
+elif age < 18:
+    print("Your admission cost is $25.")
+else:
+    print("Your admission cost is $40.")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF004.png)
 
