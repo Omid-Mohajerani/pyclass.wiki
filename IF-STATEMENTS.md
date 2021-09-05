@@ -1,4 +1,4 @@
-### A simple sample 
+### some samples 
 ```python
 cars = ['audi', 'bmw', 'subaru', 'toyota']
 for car in cars:
@@ -8,3 +8,26 @@ for car in cars:
         print(car.title())
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF001.png)
+
+Checking for Equality
+```python
+if car == 'bmw':
+```
+Ignoring Case When Checking for Equality
+```python
+if car.lower() == 'audi':
+```
+Checking for Inequality
+```python
+if car != 'bmw':
+```
+Numerical Comparisons
+```python
+if age == 18:
+if age > 18:
+if age < 18:
+if age >= 18:
+if age <= 18:
+if age_0 >= 21 and age_1 >= 21:
+if age_0 >= 21 or age_1 >= 21:
+```
