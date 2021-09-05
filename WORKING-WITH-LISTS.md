@@ -128,6 +128,7 @@ friends = ('omid', 'mahboob', 'amin', 'ehsan', 'alborz')
 friends[0] = 'Amir'
 ```
 TypeError: 'tuple' object does not support item assignment
+
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List025.png)
 
 
