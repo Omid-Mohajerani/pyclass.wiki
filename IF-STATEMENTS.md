@@ -42,4 +42,17 @@ if 'audi' in cars:
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF002.png)
 
+***
+### Checking Whether a Value Is Not in a List
+```python
+cars = ['audi', 'bmw', 'subaru', 'toyota']
+if 'Ford' not in cars:
+    print(f"Yes Ford is not in {cars}")
+else:
+    print(f"No Ford is  in {cars}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF003.png)
+
+
+
 
