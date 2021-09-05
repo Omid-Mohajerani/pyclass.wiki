@@ -31,3 +31,15 @@ if age <= 18:
 if age_0 >= 21 and age_1 >= 21:
 if age_0 >= 21 or age_1 >= 21:
 ```
+
+***
+
+### Checking Whether a Value Is in a List
+```python
+cars = ['audi', 'bmw', 'subaru', 'toyota']
+if 'audi' in cars:
+    print(f"Yes audi is in {cars}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF002.png)
+
+
