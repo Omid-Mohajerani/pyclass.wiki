@@ -72,3 +72,14 @@ for friend in friends[0:2]:
     print(f"{friend.title()}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List021.png)
+
+***
+### Copying a List
+To copy a list, you can make a slice that includes the entire original list by omitting the first index and the second index ([:])
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+your_friends = friends[:]
+print(f"Your friends List : {your_friends}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List022.png)
+
