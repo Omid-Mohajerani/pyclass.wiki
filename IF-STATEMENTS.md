@@ -81,3 +81,16 @@ for requested_topping in requested_toppings:
 print("\nFinished making your pizza!")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF005.png)
+
+***
+### Checking That a List Is Not Empty
+```python
+requested_toppings = []
+if requested_toppings:
+    for requested_topping in requested_toppings:
+        print(f"Adding {requested_topping}.")
+    print("\nFinished making your pizza!")
+else:
+    print("Are you sure you want a plain pizza?")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF006.png)
