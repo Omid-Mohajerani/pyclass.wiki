@@ -47,6 +47,9 @@ print(f"{userinput.title()} of sphere with r = {r} :  {sphearvariable}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s4h3.png)
 ### s4h4 : Calculate area and volume of a cone
+
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s4h4_00.png)
+
 ```python
 import math
 
