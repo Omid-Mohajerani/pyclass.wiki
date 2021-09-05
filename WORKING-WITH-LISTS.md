@@ -116,6 +116,11 @@ This syntax actually tells Python to associate the new variable your_friends wit
 ***
 ### Tuples
 Sometimes you’ll want to create a list of items that cannot change. Tuples allow you to do just that. Python refers to values that cannot change as immutable, and an immutable list is called a tuple.
+A tuple looks just like a list except you use parentheses instead of square brackets.
+```python
+friends = ('omid', 'mahboob', 'amin', 'ehsan', 'alborz')
+print(f"friends Tuple : {friends}")
+```
 
 
 
