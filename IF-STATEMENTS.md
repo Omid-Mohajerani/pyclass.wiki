@@ -7,3 +7,4 @@ for car in cars:
     else:
         print(car.title())
 ```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/IF001.png)
