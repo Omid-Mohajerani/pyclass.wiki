@@ -83,7 +83,8 @@ print(f"Your friends List : {your_friends}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List022.png)
 
-NOTE: If we copy with list slice it is creating a new list. To prove that we actually have two separate lists, we’ll add a new friend to each list and print the output:
+### IMPORTANT NOTE: 
+If we copy with list slice it is creating a new list. To prove that we actually have two separate lists, we’ll add a new friend to each list and print the output. If we had simply set your_friends equal to friends , we would not produce two separate lists.
 
 ```python
 friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
