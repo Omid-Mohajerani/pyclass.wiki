@@ -131,5 +131,28 @@ TypeError: 'tuple' object does not support item assignment
 
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List025.png)
 
+***
+### Looping Through All Values in a Tuple
+Just like loop in the list
+```python
+friends = ('omid', 'mahboob', 'amin', 'ehsan', 'alborz')
+
+for friend in friends:
+    print(f"My friend in tuple : {friend}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List026.png)
+
+***
+### Writing over a Tuple
+
+Although you can’t modify a tuple, you can assign a new value to a variable that represents a tuple. Actually we are overriding a tuple. 
+
+```python
+friends = ('omid', 'mahboob', 'amin', 'ehsan', 'alborz')
+friends = ('Amir', 'mahboob', 'amin', 'ehsan', 'alborz')
+
+for friend in friends:
+    print(f"My friend in tuple : {friend}")
+```
 
 
