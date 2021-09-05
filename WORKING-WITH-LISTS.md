@@ -111,7 +111,9 @@ print(f"friends friends List : {friends}")
 print(f"Your friends List : {your_friends}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List024.png)
+This syntax actually tells Python to associate the new variable your_friends with the list that is already associated with friends, so now both variables point to the same list.
 
+***
 
 
 
