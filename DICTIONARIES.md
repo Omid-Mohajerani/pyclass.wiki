@@ -77,6 +77,18 @@ for key,value in user_0.items():
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC007.png)
 
+```python 
+favorite_languages = {
+       'omid': 'python',
+       'hamid': 'c',
+       'alborz': 'ruby',
+       'amir': 'python',
+       }
+for name, language in favorite_languages.items():
+    print(f"{name.title()}'s favorite language is {language.title()}.")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC008.png)
+
 ***
 
 
