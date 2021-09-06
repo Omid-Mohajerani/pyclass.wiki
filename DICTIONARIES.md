@@ -42,3 +42,16 @@ del (cars['omid'])
 print(cars)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC005.png)
+
+***
+
+### Using get() to Access Values
+Using keys in square brackets to retrieve the value you’re interested in from a dictionary might cause one potential problem: if the key you ask for doesn’t exist, you’ll get an error
+```python
+cars = {'omid':'ford','mahboob':'minicooper'}
+print(cars['amir'])
+```
+Output: KeyError: 'amir'
+
+You can use the get() method to set a default value that will be returned if the requested key doesn’t exist. The get() method requires a key as a first argument. As a second optional argument, you can pass the value to be returned if the key doesn’t exist:
+
