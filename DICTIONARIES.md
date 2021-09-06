@@ -1,0 +1,9 @@
+A dictionary in Python is a collection of key-value pairs. Each key is connected to a value, and you can use a key to access the value associated with that key.
+
+### Accessing Values in a Dictionary
+```python
+cars = {'omid':'ford','mahboob':'minicooper'}
+omids_car = cars['omid']
+print(omids_car.upper())
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC001.png)
