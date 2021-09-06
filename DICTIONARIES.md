@@ -25,5 +25,14 @@ cars['mahboob'] = 'minicooper'
 print(cars)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC003.png)
+***
+### Modifying Values in a Dictionary
+```python
+cars = {'omid':'ford','mahboob':'minicooper'}
+cars['omid'] = 'bmw'
+print(cars)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC004.png)
 
 ***
+
