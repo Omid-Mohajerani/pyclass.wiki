@@ -15,3 +15,5 @@ cars['alborz'] = 'bmw'
 print(cars)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC002.png)
+***
+### Starting with an Empty Dictionary
