@@ -24,3 +24,6 @@ cars['omid'] = 'ford'
 cars['mahboob'] = 'minicooper'
 print(cars)
 ```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC003.png)
+
+***
