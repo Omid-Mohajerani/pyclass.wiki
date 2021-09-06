@@ -7,3 +7,11 @@ omids_car = cars['omid']
 print(omids_car.upper())
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC001.png)
+***
+### Adding New Key-Value Pairs
+```python
+cars = {'omid':'ford','mahboob':'minicooper'}
+cars['alborz'] = 'bmw'
+print(cars)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC002.png)
