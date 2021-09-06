@@ -35,4 +35,10 @@ print(cars)
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC004.png)
 
 ***
-
+### Removing Key-Value Pairs
+```python
+cars = {'omid':'ford','mahboob':'minicooper'}
+del (cars['omid'])
+print(cars)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC005.png)
