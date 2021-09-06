@@ -55,3 +55,10 @@ Output: KeyError: 'amir'
 
 You can use the get() method to set a default value that will be returned if the requested key doesn’t exist. The get() method requires a key as a first argument. As a second optional argument, you can pass the value to be returned if the key doesn’t exist:
 
+```python
+cars = {'omid':'ford','mahboob':'minicooper'}
+amircar = cars.get('amir','No car is assigned to amir')
+
+print(amircar)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC006.png)
