@@ -17,3 +17,10 @@ print(cars)
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC002.png)
 ***
 ### Starting with an Empty Dictionary
+To start filling an empty dictionary, define a dictionary with an empty set of braces and then add each key­value pair on its own line.
+```python
+cars = {}
+cars['omid'] = 'ford'
+cars['mahboob'] = 'minicooper'
+print(cars)
+```
