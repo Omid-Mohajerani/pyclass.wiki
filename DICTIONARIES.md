@@ -90,5 +90,27 @@ for name, language in favorite_languages.items():
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC008.png)
 
 ***
+### Looping Through All the Keys in a Dictionary
 
+The keys() method is useful when you don’t need to work with all of the values in a dictionary.
+
+```python
+favorite_languages = {
+       'omid': 'python',
+       'hamid': 'c',
+       'alborz': 'ruby',
+       'amir': 'python',
+       }
+for name in favorite_languages.keys(): 
+    print(name.title())
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC009.png)
+
+Looping through the keys is actually the default behavior when looping through a dictionary, so this code would have exactly the same output if you wrote . . .
+
+```python
+for name in favorite_languages: 
+
+for name in favorite_languages.keys(): 
+```
 
