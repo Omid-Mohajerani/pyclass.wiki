@@ -62,3 +62,21 @@ amircar = cars.get('amir','No car is assigned to amir')
 print(amircar)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC006.png)
+
+***
+### Looping Through All Key-Value Pairs
+```python
+user_0 = {
+              'username': 'myusername',
+              'first': 'Omid',
+              'last': 'Mohjerani',
+              }
+for key,value in user_0.items():
+    print(f"Key   : {key} ")
+    print(f"Value : {value}\n ")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC007.png)
+
+***
+
+
