@@ -149,3 +149,20 @@ print(f" Volume of a cone with r = {r} and h = {h} is :  {cone.cone_volume(r,h)}
 
 ```
 
+***
+
+### Importing Specific Functions
+You can also import a specific function from a module. Here’s the general syntax for this approach:
+
+from module_name import function_name
+
+```python
+from cone import cone_area,cone_volume
+
+r = 4
+h = 5
+print(f" Area   of a cone with r = {r} and h = {h} is :  {cone_area(r,h)}")
+print(f" Volume of a cone with r = {r} and h = {h} is :  {cone_volume(r,h)}\n")
+
+```
+*** Using as to Give a Function an Alias
