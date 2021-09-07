@@ -167,3 +167,27 @@ print(f" Volume of a cone with r = {r} and h = {h} is :  {cone_volume(r,h)}\n")
 ```
 *** 
 ### Using as to Give a Function an Alias
+
+If the name of a function you’re importing might conflict with an exist- ing name in your program or if the function name is long, you can use a short, unique alias—an alternate name similar to a nickname for the function. 
+
+```python
+from cone import cone_area as cr
+
+r = 4
+h = 5
+print(f" Area   of a cone with r = {r} and h = {h} is :  {cr(r,h)}")
+
+```
+***
+### Using as to Give a Module an Alias
+```python
+import cone as c
+
+r = 4
+h = 5
+print(f" Area   of a cone with r = {r} and h = {h} is :  {c.cone_area(r,h)}")
+print(f" Volume of a cone with r = {r} and h = {h} is :  {c.cone_volume(r,h)}\n")
+
+```
+
+
