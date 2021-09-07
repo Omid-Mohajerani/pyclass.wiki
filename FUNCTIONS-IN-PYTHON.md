@@ -136,12 +136,16 @@ def cone_volume(r,h):
     volume = pi * r ** 2 * ( h / 3 )
     return volume
 ```
-Step2: import in your code and use the function 
+
+Step2: import your code and use the function. To call a function from an imported module, enter the name of the module you imported, cone, followed by the name of the function, cone_area(), separated by a dot.
+
 ```python
 import cone
+
 r = 4
 h = 5
-print(f" Area   of a cone with r = {r} and h = {h} is :  {cone_area(r,h)}")
-print(f" Volume of a cone with r = {r} and h = {h} is :  {cone_volume(r,h)}\n")
+print(f" Area   of a cone with r = {r} and h = {h} is :  {cone.cone_area(r,h)}")
+print(f" Volume of a cone with r = {r} and h = {h} is :  {cone.cone_volume(r,h)}\n")
+
 ```
 
