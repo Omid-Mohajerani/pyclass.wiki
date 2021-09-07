@@ -113,4 +113,19 @@ for name in favorite_languages:
 
 for name in favorite_languages.keys(): 
 ```
+```python
+favorite_languages = {
+       'omid': 'python',![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC010.png)
+       'hamid': 'c',
+       'alborz': 'ruby',
+       'amir': 'python',
+       }
+
+friends = ['alborz','amir']
+
+for name in favorite_languages.keys():
+    if name in friends:
+        language = favorite_languages[name]
+        print(f"My friend {name.title()} likes {language}")
+```
 
