@@ -129,3 +129,7 @@ for name in favorite_languages.keys():
         print(f"My friend {name.title()} likes {language}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/DIC010.png)
+
+***
+
+### Looping Through a Dictionary’s Keys in a Particular Order
