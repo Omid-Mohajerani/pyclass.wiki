@@ -166,4 +166,4 @@ print(f" Volume of a cone with r = {r} and h = {h} is :  {cone_volume(r,h)}\n")
 
 ```
 *** 
-###U sing as to Give a Function an Alias
+### Using as to Give a Function an Alias
