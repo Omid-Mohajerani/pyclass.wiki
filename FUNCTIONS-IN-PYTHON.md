@@ -189,5 +189,18 @@ print(f" Area   of a cone with r = {r} and h = {h} is :  {c.cone_area(r,h)}")
 print(f" Volume of a cone with r = {r} and h = {h} is :  {c.cone_volume(r,h)}\n")
 
 ```
+***
+### Importing All Functions in a Module
 
+The asterisk in the import statement tells Python to copy every func- tion from the module pizza into this program file. Because every function is imported, you can call each function by name without using the dot notation. However, it’s best not to use this approach when you’re working with larger modules that you didn’t write: if the module has a function name that matches an existing name in your project, you can get some unexpected results
+
+```python
+from cone import *
+
+r = 4
+h = 5
+print(f" Area   of a cone with r = {r} and h = {h} is :  {cone_area(r,h)}")
+print(f" Volume of a cone with r = {r} and h = {h} is :  {cone_volume(r,h)}\n")
+
+```
 
