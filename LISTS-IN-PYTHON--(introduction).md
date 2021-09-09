@@ -63,6 +63,11 @@ friends[0] = 'Amir'
 print(friends)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/List006.png)
+```python
+friends = ['omid', 'mahboob', 'amin', 'ehsan', 'alborz']
+friends.insert(2,'abbas')
+print(friends)
+```
 
 ***
 
