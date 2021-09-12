@@ -42,5 +42,10 @@ print("If we run it again will raise an error ")
 os.mkdir('test')
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_004.png)
-***
 
+### os.makedirs()
+
+This method creates a directory recursively. It means that while creating a leaf directory if any of the intermediate level directories specified in the path is missing then the method creates them all.
+***
+### os.walk()
+This method generates the filenames in a directory tree by walking the tree in either a top-down or bottom-up manner
