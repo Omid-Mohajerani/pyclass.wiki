@@ -69,3 +69,19 @@ for dirpath,dirnames,filenames in os.walk('/tmp/sample'):
         print(f" files in {dirpath} : {file} ")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_007.png)
+
+***
+
+### os.path.join() 
+
+This method joins various path components with exactly one directory separator (“/”) following each non-empty part except for the last path component. 
+
+```python
+import os
+base_path = "/tmp/sample"
+print(base_path)
+new_path = os.path.join(base_path,"books")
+print(new_path)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_008.png)
+
