@@ -31,3 +31,16 @@ print(os.getcwd())
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_003.png)
 ***
+### os.mkdir() 
+This method creates a new directory according to the specified path. In case the specified directory already exists a FileExistsError is raised.
+```python
+import os
+print("First we create a test folder ")
+os.mkdir('test')
+print("The first mkdir is running successfully ")
+print("If we run it again will raise an error ")
+os.mkdir('test')
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_004.png)
+***
+
