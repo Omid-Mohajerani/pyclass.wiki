@@ -61,6 +61,11 @@ for dirpath,dirnames,filenames in os.walk('/tmp/sample'):
     print(f"files in path {dirpath} are {filenames}")
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_006.png)
-
-
-
+example2: 
+```python
+import os
+for dirpath,dirnames,filenames in os.walk('/tmp/sample'):
+    for file in filenames:
+        print(f" files in {dirpath} : {file} ")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_007.png)
