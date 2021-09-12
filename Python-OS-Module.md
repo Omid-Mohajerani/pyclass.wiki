@@ -13,4 +13,11 @@ This method returns the location of the current working directory (CWD).
 import os
 print(os.getcwd())
 ```
+*** 
+### os.listdir()
+```python
+import os
+print(os.listdir())
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_002.png)
 ***
