@@ -92,3 +92,15 @@ import os
 print(os.path.isfile("/tmp/sample/doc.pdf"))
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_009.png)
+***
+### os.system()
+Execute Shell Commands with os.system(). In this example we created a file - echo a text in the file and then we read and printed the content.
+```python
+import os
+os.system('touch /tmp/sample/1.txt')
+os.system('echo "This is a sample text" > /tmp/sample/1.txt')
+with open("/tmp/sample/1.txt") as f:
+    contents = f.read()
+    print(contents)
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_010.png)
