@@ -21,3 +21,13 @@ print(os.listdir())
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_002.png)
 ***
+### os.chdir() 
+It changes CWD to the specified path.
+```python
+import os
+print(os.getcwd())
+os.chdir("/Users/omidmohajerani")
+print(os.getcwd())
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_003.png)
+***
