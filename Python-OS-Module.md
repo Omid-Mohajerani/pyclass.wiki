@@ -84,4 +84,11 @@ new_path = os.path.join(base_path,"books")
 print(new_path)
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_008.png)
-
+***
+### os.path.isfile()
+This method checks whether the specified path corresponds to an existing file or not. 
+```python
+import os
+print(os.path.isfile("/tmp/sample/doc.pdf"))
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_009.png)
