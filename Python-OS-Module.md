@@ -49,3 +49,18 @@ This method creates a directory recursively. It means that while creating a leaf
 ***
 ### os.walk()
 This method generates the filenames in a directory tree by walking the tree in either a top-down or bottom-up manner
+We want to list all files and folders in /tmp/sample
+ 
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_005.png)
+```python
+import os
+for dirpath,dirnames,filenames in os.walk('/tmp/sample'):
+    print(f"Directorie in path {dirpath} are {dirnames}")
+print("\n")
+for dirpath,dirnames,filenames in os.walk('/tmp/sample'):
+    print(f"files in path {dirpath} are {filenames}")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/os_006.png)
+
+
+
