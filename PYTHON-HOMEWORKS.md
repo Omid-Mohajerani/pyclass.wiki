@@ -93,7 +93,7 @@ print((list1[:]+list2[:]+list3[:])[::-2])
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s5h1.png) 
 
 ***
-### s5h23: Ask a list of fruits from the User and show the number of unique fruits
+### s5h3: Ask a list of fruits from the User and show the number of unique fruits
 ```python
 firstfruit = input("Enter name of a fruit: ")
 fruits = []
