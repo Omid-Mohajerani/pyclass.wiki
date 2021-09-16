@@ -94,3 +94,23 @@ print((list1[:]+list2[:]+list3[:])[::-2])
 
 ***
 ### s5h23: Ask a list of fruits from the User and show the number of unique fruits
+```python
+firstfruit = input("Enter name of a fruit: ")
+fruits = []
+fruits.append(firstfruit.title())
+condition = "True"
+while condition == "True":
+    nextfruite = input("Enter name of another fruite or enter 'End' to finish: ")
+    if nextfruite.title() == "End":
+        condition = "False"
+        break
+    fruits.append(nextfruite.title())
+    print(f"All fruits:    {fruits}")
+    uniquefruits = set(fruits)
+    print(f"Unique fruits: {uniquefruits}")
+print(f"You have entered {len(fruits)} fruits that {len(uniquefruits)} are unique")
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s5h3.png)
+
+***
+
