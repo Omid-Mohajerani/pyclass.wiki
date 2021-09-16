@@ -82,6 +82,15 @@ newlist = list1[:] + list2[:] + list3[:]
 print(newlist[::-2])
 ```
 ![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s5h1.png) 
+***
+### s5h2: add 3 lists and print in reversed Decussated ( in one line of code)
+```python
+list1 = [1,2,3]
+list2 = [4,5,6]
+list3 = [7,8,9]
+print((list1[:]+list2[:]+list3[:])[::-2])
+```
+![](https://raw.githubusercontent.com/Omid-Mohajerani/pyclass/main/imgs/s5h1.png) 
 
 ***
 
