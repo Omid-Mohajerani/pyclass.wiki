@@ -47,3 +47,27 @@ rows = cursor.execute(
 print(rows)
 connection.close()
 ```
+### Modifying Data in the SQLite Database
+```python
+import sqlite3
+connection = sqlite3.connect("addressbook.db")
+cursor = connection.cursor()
+phone = "0175121212"
+name = "Omid Mohajerani"
+cursor.execute(
+    "UPDATE contacts SET phone = ? WHERE name = ?",
+    (phone, name)
+)
+connection.close()
+```
+```python
+import sqlite3
+connection = sqlite3.connect("addressbook.db")
+cursor = connection.cursor()
+name = "Omid Mohajerani"
+cursor.execute(
+    "DELETE FROM contacts WHERE name = ?",
+    (name,)
+)
+connection.close()
+```
