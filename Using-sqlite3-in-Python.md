@@ -31,6 +31,19 @@ connection = sqlite3.connect("addressbook.db")
 cursor = connection.cursor()
 rows = cursor.execute("SELECT name, phone FROM contacts").fetchall()
 print(rows)
-connection.commit()
+connection.close()
+```
+
+```python
+import sqlite3
+connection = sqlite3.connect("addressbook.db")
+cursor = connection.cursor()
+name = 'Omid Mohajerani'
+
+rows = cursor.execute(
+    "SELECT name, phone FROM contacts WHERE name = ?",
+    (name,),
+).fetchall()
+print(rows)
 connection.close()
 ```
